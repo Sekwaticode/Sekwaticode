@@ -1,39 +1,57 @@
-[![MasterHead](https://i.pinimg.com/originals/37/9e/be/379ebe8f2a043833bededd41d4987cbd.gif)](https://rishavchanda.io)
+# Hi 👋 I'm Lebogang Sekwati
 
-Hi 👋 My name is Lebogang
-=========================
+### Full-Stack Web Developer | React, Next.js, TypeScript, Supabase
 
-Aspiring Full Stack Web Developer
----------------------------------
+I turn rough ideas into working web apps for small businesses. I run [Sekwaticode](https://sekwaticode.com), where I work directly with business owners from the first conversation to handover. I build with AI tools such as Claude Code.
 
-Embarking on my journey as a full stack web developer has been an exhilarating adventure. I've delved into the intricacies of JavaScript, HTML, and CSS for crafting engaging user interfaces. Handling databases using PostgreSQL, orchestrating with Docker, and mastering server-side scripting with Node.js has brought depth to my projects. I find joy in solving coding puzzles, and each project is a stepping stone in refining my skills. Excited for the ongoing exploration and the innovations ahead!
+- 🌍 Based in South Africa and available for US business hours
+- 💼 Open to full-stack, front-end and AI developer roles
+- 🎓 National Certificate in IT: Systems Development (NQF Level 5)
+- 🌐 Portfolio: [lebogangsekwati.netlify.app](https://lebogangsekwati.netlify.app/)
 
-* 🌍  I'm based in South Africa
-* 🧠  I'm learning Next.js
-* 🤝  I'm open to collaborating on Beginner level javascript programme
-* ⚡  I am also interested in developing basic java skills for back-end development
-<img src="https://i.pinimg.com/564x/57/be/f9/57bef9ad55ace5f7a9b7b8f43e302900.jpg" alt="Description of the image">
+## Featured projects
 
-### Skills
+### [TriageDesk](https://ithelpdeskapp.netlify.app/)
 
+An AI help desk for small businesses and their IT support company.
+
+- A client reports a problem in plain English, and AI suggests a priority, a likely fix and a reply
+- A technician edits and approves every reply before the client sees it
+- Built with Next.js and Supabase, and live within a day
+
+**[Try the demo](https://ithelpdeskapp.netlify.app/)** (no sign-up needed) | **[Watch the video](https://youtu.be/FUOg-4gpA3g)**
+
+### [CoverPro](https://sekwaticode.co.za/)
+
+An escrow-based marketplace for freelancers and service pros, built for a client.
+
+- Customised an existing codebase and developed the front-end landing page
+- Replaced Stripe with TradeSafe for escrow payments
+- Works with GraphQL and REST APIs
+
+**[Visit the site](https://sekwaticode.co.za/)**
+
+## Skills
 
 <p align="left">
-<a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/javascript-colored.svg" width="36" height="36" alt="JavaScript" /></a><a href="https://developer.mozilla.org/en-US/docs/Glossary/HTML5" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/html5-colored.svg" width="36" height="36" alt="HTML5" /></a><a href="https://www.w3.org/TR/CSS/#css" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/css3-colored.svg" width="36" height="36" alt="CSS3" /></a><a href="https://www.postgresql.org/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/postgresql-colored.svg" width="36" height="36" alt="PostgreSQL" /></a><a href="https://nodejs.org/en/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/nodejs-colored.svg" width="36" height="36" alt="NodeJS" /></a><a href="https://www.docker.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/docker-colored.svg" width="36" height="36" alt="Docker" /></a>
+  <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/javascript-colored.svg" width="36" height="36" alt="JavaScript" /></a>
+  <a href="https://www.typescriptlang.org/"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/typescript-colored.svg" width="36" height="36" alt="TypeScript" /></a>
+  <a href="https://react.dev/"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/react-colored.svg" width="36" height="36" alt="React" /></a>
+  <a href="https://nextjs.org/"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/nextjs-colored-dark.svg" /><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/nextjs-colored.svg" width="36" height="36" alt="Next.js" /></picture></a>
+  <a href="https://tailwindcss.com/"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/tailwindcss-colored.svg" width="36" height="36" alt="Tailwind CSS" /></a>
+  <a href="https://developer.mozilla.org/en-US/docs/Glossary/HTML5"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/html5-colored.svg" width="36" height="36" alt="HTML5" /></a>
+  <a href="https://www.w3.org/TR/CSS/#css"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/css3-colored.svg" width="36" height="36" alt="CSS3" /></a>
+  <a href="https://nodejs.org/en/"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/nodejs-colored.svg" width="36" height="36" alt="Node.js" /></a>
+  <a href="https://www.postgresql.org/"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/postgresql-colored.svg" width="36" height="36" alt="PostgreSQL" /></a>
+  <a href="https://supabase.com/"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/supabase-colored.svg" width="36" height="36" alt="Supabase" /></a>
+  <a href="https://graphql.org/"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/graphql-colored.svg" width="36" height="36" alt="GraphQL" /></a>
+  <a href="https://www.docker.com/"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/docker-colored.svg" width="36" height="36" alt="Docker" /></a>
+  <a href="https://git-scm.com/"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/git-colored.svg" width="36" height="36" alt="Git" /></a>
+  <a href="https://www.figma.com/"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/figma-colored.svg" width="36" height="36" alt="Figma" /></a>
 </p>
 
+## Get in touch
 
-### Socials
-
-<p align="left"> <a href="https://www.github.com/Sekwaticode" target="_blank" rel="noreferrer"> <picture> <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/github-dark.svg" /> <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/github.svg" /> <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/github.svg" width="32" height="32" /> </picture> </a> <a href="https://www.linkedin.com/in/lebogang-sekwati-544751191" target="_blank" rel="noreferrer"> <picture> <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/linkedin-dark.svg" /> <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/linkedin.svg" /> <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/linkedin.svg" width="32" height="32" /> </picture> </a></p>
-
-### Badges
-
-<b>My GitHub Stats</b>
-
-<a href="http://www.github.com/Sekwaticode"><img src="https://github-readme-stats.vercel.app/api?username=Sekwaticode&show_icons=true&hide=&count_private=true&title_color=0891b2&text_color=ffffff&icon_color=0891b2&bg_color=1c1917&hide_border=true&show_icons=true" alt="Sekwaticode's GitHub stats" /></a>
-
-<a href="http://www.github.com/Sekwaticode"><img src="https://github-readme-streak-stats.herokuapp.com/?user=Sekwaticode&stroke=ffffff&background=1c1917&ring=0891b2&fire=0891b2&currStreakNum=ffffff&currStreakLabel=0891b2&sideNums=ffffff&sideLabels=ffffff&dates=ffffff&hide_border=true" /></a>
-
-<a href="http://www.github.com/Sekwaticode"><img src="https://github-readme-activity-graph.cyclic.app/graph?username=Sekwaticode&bg_color=1c1917&color=ffffff&line=0891b2&point=ffffff&area_color=1c1917&area=true&hide_border=true&custom_title=GitHub%20Commits%20Graph" alt="GitHub Commits Graph" /></a>
-
-<a href="https://github.com/Sekwaticode" align="left"><img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Sekwaticode&langs_count=10&title_color=0891b2&text_color=ffffff&icon_color=0891b2&bg_color=1c1917&hide_border=true&locale=en&custom_title=Top%20%Languages" alt="Top Languages" /></a>
+- 📧 [info@sekwaticode.com](mailto:info@sekwaticode.com)
+- 💼 [LinkedIn](https://www.linkedin.com/in/lebogang-sekwati-544751191)
+- 💬 [WhatsApp](https://wa.me/27696731098)
