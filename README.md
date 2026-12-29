@@ -4,6 +4,10 @@
 
 I turn rough ideas into working web apps for small businesses. I run [Sekwaticode](https://sekwaticode.com), where I work directly with business owners from the first conversation to handover. I build with AI tools such as Claude Code.
 
+<p align="center">
+  <a href="https://giphy.com/gifs/BoschGlobal-coding-home-office-remote-working-umYMU8G2ixG5mJBDo5"><img src="https://media.giphy.com/media/umYMU8G2ixG5mJBDo5/giphy.gif" width="300" alt="Animation of someone coding in a home office" /></a>
+</p>
+
 - 🌍 Based in South Africa and available for US business hours
 - 💼 Open to full-stack, front-end and AI developer roles
 - 🎓 National Certificate in IT: Systems Development (NQF Level 5)
